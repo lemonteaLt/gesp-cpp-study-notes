@@ -148,7 +148,14 @@ int lower_bound_idx(const vector<int>& a, int target) {
 
 ---
 
-## 五、版权说明
+## 五、更多专题速查页面（GitHub Pages 在线直读）
+
+- [GESP C++ 1–8 级 6 大高频丢分代码陷阱与 C++11 自检清单](./pitfalls-cpp11.html)
+- [GESP C++ 1–4 级核心考点速查与考前 7 天冲刺清单](./gesp-l1-l4-cheatsheet.html)
+
+---
+
+## 六、版权说明
 
 - 官方真题、竞赛大纲与题目原始版权归 **中国计算机学会（CCF）** 所有，本仓库不包含任何官方原始 PDF 文件。
 - 本仓库中的学习路线整理、C++11 代码模板与避坑清单遵循 **MIT License** 开源，欢迎 Star、Fork 或提交 PR 补充更多常用算法模板。
